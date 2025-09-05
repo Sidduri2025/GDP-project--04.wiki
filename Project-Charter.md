@@ -11,7 +11,7 @@ This project aims to improve the client’s workflow by providing an AI-powered 
 
 * Overall efficiency of therapy management is improved, reducing the need for frequent in-person visits.
 
-** Required functionality**
+**Required functionality**
 The system will provide the following core features:
  #Patient Mobile App:
       Daily reminders for scheduled exercises.
