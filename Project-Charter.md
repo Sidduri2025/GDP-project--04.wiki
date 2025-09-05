@@ -13,7 +13,7 @@ This project aims to improve the client’s workflow by providing an AI-powered 
 
 **Required functionality**
 The system will provide the following core features:
- **Patient Mobile App**:
+**Patient Mobile App**:
       Daily reminders for scheduled exercises.
       Real-time feedback on posture using edge AI and device cameras.
       Exercise logs for tracking progress.
