@@ -10,5 +10,11 @@ Welcome to the GDP-project--04 wiki!
 **GitHub:** [chaithanyareddypailla](https://github.com/chaithanyareddypailla)  
 **Strengths & Interests:** Machine learning, SQL, Python
 
+-----
+
+**UserName:** Akshara266 
+**GitHub:** [Akshara266](https://github.com/Akshara266)  
+**Strengths & Interests:** Java, Wed application, Springboot
+
 
 
