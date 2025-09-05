@@ -18,6 +18,9 @@ Welcome to the GDP-project--04 wiki!
 
 ------
 
-**UserName**: praneetha2908
+**UserName**: praneetha2908  
+
 **GitHub**: [praneetha2908](https://github.com/praneetha2908)  
-**Strengths & Interests**: Python, Data Structures, Machine learning
+
+**Strengths & Interests**: Python, Data Structures, Machine Learning  
+
