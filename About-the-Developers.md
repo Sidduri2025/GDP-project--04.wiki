@@ -16,6 +16,8 @@ Welcome to the GDP-project--04 wiki!
 **GitHub**: [Akshara266](https://github.com/Akshara266)  
 **Strengths & Interests**: Java, Web application, Springboot
 
+------
 
-
-
+**UserName**: praneetha2908
+**GitHub**: [praneetha2908](https://github.com/praneetha2908)  
+**Strengths & Interests**: Python, Data Structures, Machine learning
